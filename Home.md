@@ -1,1 +1,4 @@
-Welcome to the grads wiki!
+## wiki pages
+
+* [[domain model]]
+* [[web pages]]
