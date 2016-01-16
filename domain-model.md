@@ -2,6 +2,7 @@ User
 
 * hasOne Account
 * hasOne UserType
+* boolean isActive
 
 Account (credentials) TODO
 
