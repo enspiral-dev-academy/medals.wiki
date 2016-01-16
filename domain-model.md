@@ -19,10 +19,11 @@ GradUser
 Profile
 
 * string fullName
-* string photo (url)
+* string photoUrl
+* string cvUrl
 * string email
 * string phoneNumber
-* string summary (paragraph)
+* string summary
 * hasMany Highlights
 * hasMany Links
 * hasMany Tags
