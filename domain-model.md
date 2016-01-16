@@ -2,7 +2,7 @@ User
 
 * hasOne Account
 * hasOne UserType
-* boolean isActive
+* boolean isVisible
 
 Account (credentials) TODO
 
