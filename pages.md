@@ -17,4 +17,4 @@ Add/edit profile (authenticated only)
 
 Account listing (admins only)
 * An "Is Admin" toggle to add/remove other admins
-* An "Is Active" toggle to control profile visibilty without deleting the profile
+* An "Is Visible" toggle to control profile visibilty without deleting the profile
